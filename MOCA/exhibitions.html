@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exhibitions | MOCA Kuantan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Exhibitions &amp; Galleries</h1>
+      <p>Explore the spaces of MOCA and the exhibitions it has hosted.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <h2>Gallery Spaces</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="thumb t1" style="--img:url('images/hero.jpg')" data-label="MOCA Main Gallery"></div>
+          <div class="body">
+            <h3>MOCA Main Gallery</h3>
+            <p>The original museum building, restored by the Pahang State Museum Corporation
+               inside the Sultan Haji Ahmad Shah Royal Museum Complex.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb t5" style="--img:url('images/moca-plus.jpg')" data-label="MOCA Plus"></div>
+          <div class="body">
+            <h3>MOCA Plus</h3>
+            <p>The extension launched on 18 May 2025, giving the museum room for larger and
+               multiple exhibitions at the same time.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb t2" data-label="Royal Museum Complex"></div>
+          <div class="body">
+            <h3>Royal Museum Complex</h3>
+            <p>Your visit is next to the Sultan Haji Ahmad Shah Royal Museum and the Royal
+               Library, so you can explore Pahang's royal history on the same trip.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-paper">
+    <div class="container">
+      <h2>Exhibition Archive</h2>
+
+      <!-- Search form (validated in exhibitions.js) -->
+      <form id="filterForm" class="filter-bar" novalidate>
+        <input type="text" id="searchText" placeholder="Search by title or artist..." maxlength="40">
+        <select id="typeFilter">
+          <option value="all">All types</option>
+          <option value="solo">Solo exhibition</option>
+          <option value="group">Group exhibition</option>
+          <option value="heritage">Heritage showcase</option>
+        </select>
+        <button class="btn dark" type="submit">Search</button>
+      </form>
+      <div id="searchError" class="alert error"></div>
+      <p id="resultCount" class="hint"></p>
+
+      <div class="grid" id="exhibitionList"></div>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+  <script src="js/exhibitions.js"></script>
+</body>
+</html>

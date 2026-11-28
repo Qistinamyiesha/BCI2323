@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | MOCA Kuantan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Create an Account</h1>
+      <p>Register to book tickets and keep track of your museum visits.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <form id="registerForm" class="form-card" novalidate>
+        <div id="registerAlert" class="alert"></div>
+
+        <div class="field">
+          <label for="regName">Full name</label>
+          <input type="text" id="regName" placeholder="e.g. Nur Aisyah binti Ahmad">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="field">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" placeholder="you@example.com">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="row-2">
+          <div class="field">
+            <label for="regPhone">Phone number</label>
+            <input type="tel" id="regPhone" placeholder="012-3456789">
+            <div class="error-msg"></div>
+          </div>
+          <div class="field">
+            <label for="regNationality">Nationality</label>
+            <select id="regNationality">
+              <option value="">-- Select --</option>
+              <option value="malaysian">Malaysian</option>
+              <option value="foreigner">Non-Malaysian</option>
+            </select>
+            <div class="error-msg"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword">
+          <div class="strength"><span id="strengthBar"></span></div>
+          <div class="hint">At least 8 characters with uppercase, lowercase and a number.</div>
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="field">
+          <label for="regConfirm">Confirm password</label>
+          <input type="password" id="regConfirm">
+          <div class="error-msg"></div>
+        </div>
+
+        <div class="field">
+          <div class="checkbox-row">
+            <input type="checkbox" id="regTerms">
+            <label for="regTerms" style="font-weight:400">I agree to the museum's visitor rules and terms of use.</label>
+          </div>
+          <div class="error-msg"></div>
+        </div>
+
+        <button type="submit" class="btn dark" style="width:100%">Register</button>
+        <p class="hint" style="text-align:center">Already have an account? <a href="login.html">Log in</a></p>
+      </form>
+    </div>
+  </section>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
